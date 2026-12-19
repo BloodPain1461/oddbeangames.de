@@ -7,24 +7,29 @@
 - Genre: cozy cleaning and building simulation
 - Platform: PC (Windows) on Steam, Steam Deck support planned
 - Players: 1 to 4, online co-op
-- Playtime: about 25 to 30 hours to the finale
+- Playtime: about 25 to 30 hours to the finale, about 40 hours for 100 %
 - Languages: English, German, French, Spanish, Italian, Polish, Portuguese (Brazil), Russian, Turkish, Japanese, Korean, Simplified Chinese
 - Release: full release, no Early Access, date to be announced
-- Demo: free demo at Free on Steam, date to be announced
+- Demo: free demo on Steam, date to be announced
+- Steam page: coming in early 2027
 - Studio: Odd Bean Games, Neustadt an der Weinstraße, Germany
 
 ## What you do
 
 - Wipe, scoop and skim oil. Every clean field pays out, every new tool cleans a wider strip, from a sponge to a coast guard boat.
-- Fish return a day after you clean. Photograph 36 species for your logbook, from herring to orca.
+- Fish return a day after you clean. Photograph 40 species for your logbook, from herring to humpback whale.
+- Rescue oiled gulls, puffins and seals: wash them at Rosa's care station, name them and set them free.
 - Bring full barrels home before they leak and ride out storms. Meet Grandma Greta, grumpy Captain Hinnerk and the other people of the bay.
 - Letters signed "L." wash up in bottles. Collect them, find the five leaks and the evidence against the oil tycoon.
+- Build home stations with Bodo's build hammer and send out cleaning robots: the crab, the ray and the orca.
+- Daily challenge: a new area every day, ten minutes, a Steam leaderboard and points for rewards.
+- Win flags, horns and a seagull companion at Kalle's fair and repaint your boat at Merle's workshop.
 
 ## Pages
 
-- [Website (German)](https://oddbeangames.de/): Game page with trailer, features, roadmap and FAQ.
+- [Website (German)](https://oddbeangames.de/): Game page with features, screenshots, roadmap and FAQ.
 - [Website (English)](https://oddbeangames.de/en/): The same page in English.
-- [Press kit](https://oddbeangames.de/en/press/): Fact sheet, description, logos and key art to download ([German](https://oddbeangames.de/presse/)).
+- [Press kit](https://oddbeangames.de/en/press/): Fact sheet, description, screenshots, logos and key art to download ([German](https://oddbeangames.de/presse/)).
 - [Contact](https://oddbeangames.de/en/contact/): Contact form for questions, bugs, ideas and press or creator requests.
 - [Legal notice](https://oddbeangames.de/en/legal-notice/) and [Privacy policy](https://oddbeangames.de/en/privacy/)
 
