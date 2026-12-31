@@ -4,7 +4,7 @@
 
 ## Facts
 
-- Genre: cozy cleaning and building simulation
+- Genre: cozy cleaning and building simulation with a story
 - Platform: PC (Windows) on Steam, Steam Deck support planned
 - Players: 1 to 4, online co-op
 - Playtime: about 25 to 30 hours to the finale, about 40 hours for 100 %
@@ -21,9 +21,17 @@
 - Rescue oiled gulls, puffins and seals: wash them at Rosa's care station, name them and set them free.
 - Bring full barrels home before they leak and ride out storms. Meet Grandma Greta, grumpy Captain Hinnerk and the other people of the bay.
 - Letters signed "L." wash up in bottles. Collect them, find the five leaks and the evidence against the oil tycoon.
+- Six cleaning tools, five boats and dozens of upgrades, up to a fleet of cleaning robots.
+- A main story, side quests from the people of the bay, and hidden finds such as treasure chests.
+- Take the underwater drone through kelp forests to special places on the seabed.
 - Build home stations with Bodo's build hammer and send out cleaning robots: the crab, the ray and the orca.
 - Daily challenge: a new area every day, ten minutes, a Steam leaderboard and points for rewards.
 - Win flags, horns and a seagull companion at Kalle's fair and repaint your boat at Merle's workshop.
+
+## In development, planned for release
+
+- Townsfolk with daily routines (fishing, ball games, catching butterflies), a mail boat and an ice cream boat
+- Outposts around the bay that you rebuild with shells and collected material
 
 ## Pages
 
@@ -36,7 +44,6 @@
 ## Social media
 
 - [TikTok @clean.the.bay.odd](https://www.tiktok.com/@clean.the.bay.odd)
-- [Instagram @oddbeangames](https://www.instagram.com/oddbeangames/)
 - [X @oddbeangames](https://x.com/oddbeangames)
 - [YouTube @OddBeanGames](https://www.youtube.com/@OddBeanGames)
 
